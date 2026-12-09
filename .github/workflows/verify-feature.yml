@@ -1,8 +1,8 @@
-name: Verify daily allowance feature
+name: Verify trip types and report
 on:
   push:
     branches:
-      - feature/dobovi-hotel-report
+      - fix/trip-types-and-report
   workflow_dispatch:
 permissions:
   contents: read
