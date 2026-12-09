@@ -22,7 +22,7 @@ const cityTrip={...second,id:'city',kind:'city',date:'2026-11-22',city:'Київ
 assert.equal(totalValues([trip,cityTrip],'2026-11',30000,500).tripCount,1);
 assert.equal(totalValues([trip,cityTrip],'2026-11',30000,500).dailyPay,500);
 const repeated=reportText([trip,{...second,city:'Київ'}],'2026-11',{});
-assert.match(repeated,/Відрядження: Київ, Київ - 2 днів/);
+assert.match(repeated,/Відрядження: Київ, Київ - 2 дні/);
 assert.doesNotMatch(reportText([cityTrip],'2026-11',{}),/Відрядження: Київ/);
 const report=reportText([trip,second],'2026-11',{});
 assert.ok(report.indexOf('Пальне всього:')<report.indexOf('Проживання в готелях:'));
